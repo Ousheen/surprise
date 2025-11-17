@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>何以华夏·问道中原 寻光组队 | Why Huaxia·Inquiring Central Plains Seeking Light Team Formation</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js"></script>
+  
+  <!-- 配置Tailwind自定义颜色和字体 -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'mountain-green': '#2A6F30',      // 青山绿
+            'mountain-green-light': '#4A8F50',// 浅青山绿
+            'central-plains-yellow': '#E6B85C',// 中原黄
+            'central-plains-yellow-light': '#F2D388',// 浅中原黄
+          },
+          fontFamily: {
+            sans: ['Noto Sans SC', 'sans-serif'],
+            serif: ['Noto Serif SC', 'serif'],
+          },
+        },
+      }
+    }
+  </script>
+  
+  <style type="text/tailwindcss">
+    @layer utilities {
+      .content-auto {
+        content-visibility: auto;
+      }
+      .bg-pattern {
+        background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%232a6f30' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
+      }
+      .scroll-reveal {
+        opacity: 0;
+        transform: translateY(20px);
+        transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+      }
+      .scroll-reveal.active {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      .seal {
+        position: relative;
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #E6B85C;
+        color: #2A6F30;
+        font-weight: bold;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      }
+      .seal::before {
+        content: '';
+        position: absolute;
+        width: 100px;
+        height: 100px;
+        border: 2px solid #2A6F30;
+        border-radius: 50%;
+      }
+      .chinese-border {
+        border-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='75' height='75'%3E%3Cg fill='none' stroke='%232A6F30' stroke-width='2'%3E%3Cpath d='M1 1h73v73H1z'/%3E%3Cpath d='M8 8h59v59H8z'/%3E%3Cpath d='M8 8l59 59M67 8L8 67'/%3E%3C/g%3E%3C/svg%3E") 25;
+      }
+      .theme-character {
+        font-family: 'Noto Serif SC', serif;
+        letter-spacing: 0.05em;
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-white bg-pattern min-h-screen">
+  <!-- 顶部导航 -->
+  <header class="bg-white/90 backdrop-blur-sm shadow-sm sticky top-0 z-50 transition-all duration-300">
+    <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+      <div class="flex items-center space-x-2">
+        <div class="w-10 h-10 rounded-full bg-mountain-green flex items-center justify-center">
+          <i class="fa fa-book text-white text-xl"></i>
+        </div>
+        <div>
+          <h1 class="text-mountain-green font-serif text-xl md:text-2xl font-bold theme-character">何以华夏·问道中原</h1>
+          <p class="text-xs text-gray-500">Why Huaxia·Inquiring Central Plains</p>
+        </div>
+      </div>
+      <div class="hidden md:block">
+        <p class="text-central-plains-yellow font-serif text-lg font-bold">寻光组队 | Seeking Light Team Formation</p>
+      </div>
+      <div id="userStatus" class="text-sm text-gray-600 hidden">
+        <span id="currentUser"></span>
+        <button id="logoutBtn" class="ml-2 text-mountain-green hover:text-mountain-green-light transition-colors">
+          <i class="fa fa-sign-out"></i> 退出 | Logout
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 主内容区 -->
+  <main class="container mx-auto px-4 py-8 md:py-16">
+    <!-- 登录区域 -->
+    <section id="loginSection" class="max-w-md mx-auto scroll-reveal">
+      <div class="bg-white rounded-lg shadow-lg p-6 md:p-8 border-4 border-solid chinese-border">
+        <div class="text-center mb-8">
+          <h2 class="text-2xl md:text-3xl font-serif font-bold text-mountain-green mb-2 theme-character">
+            抽签系统 | Drawing System
+          </h2>
+          <p class="text-gray-600">请输入姓名和密码登录 | Please enter your name and password to login</p>
+        </div>
+        
+        <form id="loginForm" class="space-y-4">
+          <div>
+            <label for="name" class="block text-sm font-medium text-gray-700 mb-1">
+              姓名 | Name
+            </label>
+            <input type="text" id="name" name="name" required
+                  class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-mountain-green focus:border-mountain-green transition-all"
+                  placeholder="请输入您的姓名 | Enter your name">
+          </div>
+          
+          <div>
+            <label for="password" class="block text-sm font-medium text-gray-700 mb-1">
+              密码 | Password
+            </label>
+            <input type="password" id="password" name="password" required
+                  class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-mountain-green focus:border-mountain-green transition-all"
+                  placeholder="请输入指定密码 | Enter designated password">
+          </div>
+          
+          <div class="pt-2">
+            <button type="submit" 
+                  class="w-full bg-mountain-green hover:bg-mountain-green-light text-white font-medium py-3 px-4 rounded-md transition-all transform hover:scale-[1.02] active:scale-[0.98] flex items-center justify-center">
+              <i class="fa fa-sign-in mr-2"></i>
+              <span>登录 | Login</span>
+            </button>
+          </div>
+        </form>
+        
+        <div class="mt-6 text-center text-sm text-gray-500">
+          <p>管理员登录请使用管理员密码 | Administrators use admin password to login</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 抽签区域 -->
+    <section id="drawingSection" class="max-w-2xl mx-auto hidden scroll-reveal">
+      <div class="bg-white rounded-lg shadow-lg p-6 md:p-8 border-4 border-solid chinese-border">
+        <div class="text-center mb-6">
+          <h2 class="text-2xl md:text-3xl font-serif font-bold text-mountain-green mb-2 theme-character">
+            分组抽签 | Group Drawing
+          </h2>
+          <p class="text-gray-600">点击下方按钮进行抽签 | Click the button below to draw your group</p>
+        </div>
+        
+        <div class="text-center py-6">
+          <p class="text-lg mb-6" id="drawingUserName"></p>
+          
+          <button id="drawButton" 
+                class="bg-central-plains-yellow hover:bg-central-plains-yellow-light text-mountain-green font-bold py-3 px-8 rounded-md transition-all transform hover:scale-[1.05] active:scale-[0.95] text-lg flex items-center justify-center mx-auto">
+            <i class="fa fa-random mr-2"></i>
+            <span>开始抽签 | Start Drawing</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 结果展示区域 -->
+    <section id="resultSection" class="max-w-2xl mx-auto hidden scroll-reveal">
+      <div class="bg-white rounded-lg shadow-lg p-6 md:p-8 border-4 border-solid chinese-border">
+        <div class="text-center mb-8">
+          <h2 class="text-2xl md:text-3xl font-serif font-bold text-mountain-green mb-2 theme-character">
+            抽签结果 | Drawing Result
+          </h2>
+          <p class="text-gray-600">您的分组信息 | Your group information</p>
+        </div>
+        
+        <div class="text-center py-8">
+          <p class="text-lg mb-8" id="resultUserName"></p>
+          
+          <div class="seal mx-auto mb-8 text-3xl md:text-4xl" id="groupNumber">
+            1组
+          </div>
+          
+          <p class="text-gray-600 text-lg" id="groupName"></p>
+          <p class="text-gray-500 text-sm mt-2" id="groupNameEn"></p>
+          
+          <div class="mt-10">
+            <button id="backButton" 
+                  class="bg-gray-200 hover:bg-gray-300 text-gray-700 font-medium py-2 px-6 rounded-md transition-all">
+              <i class="fa fa-arrow-left mr-1"></i> 返回 | Back
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 管理员区域 -->
+    <section id="adminSection" class="max-w-3xl mx-auto hidden scroll-reveal">
+      <div class="bg-white rounded-lg shadow-lg p-6 md:p-8 border-4 border-solid chinese-border">
+        <div class="text-center mb-8">
+          <h2 class="text-2xl md:text-3xl font-serif font-bold text-mountain-green mb-2 theme-character">
+            管理员面板 | Admin Panel
+          </h2>
+          <p class="text-gray-600">分组信息管理 | Group information management</p>
+        </div>
+        
+        <div class="space-y-6">
+          <div>
+            <h3 class="text-lg font-medium text-mountain-green mb-3 flex items-center">
+              <i class="fa fa-bar-chart mr-2"></i> 分组统计 | Group Statistics
+            </h3>
+            <div class="h-64">
+              <canvas id="groupChart"></canvas>
+            </div>
+          </div>
+          
+          <div class="pt-4 border-t border-gray-200">
+            <h3 class="text-lg font-medium text-mountain-green mb-3 flex items-center">
+              <i class="fa fa-download mr-2"></i> 下载分组信息 | Download Group Information
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <button id="downloadAllBtn" 
+                    class="bg-mountain-green hover:bg-mountain-green-light text-white font-medium py-3 px-4 rounded-md transition-all flex items-center justify-center">
+                <i class="fa fa-file-excel-o mr-2"></i>
+                <span>下载全部数据 | Download All Data</span>
+              </button>
+              
+              <button id="downloadSummaryBtn" 
+                    class="bg-central-plains-yellow hover:bg-central-plains-yellow-light text-mountain-green font-medium py-3 px-4 rounded-md transition-all flex items-center justify-center">
+                <i class="fa fa-file-text-o mr-2"></i>
+                <span>下载汇总信息 | Download Summary</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        
+        <div class="mt-10 text-center">
+          <button id="adminBackButton" 
+                class="bg-gray-200 hover:bg-gray-300 text-gray-700 font-medium py-2 px-6 rounded-md transition-all">
+            <i class="fa fa-arrow-left mr-1"></i> 返回 | Back
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 提示信息 -->
+    <div id="toast" class="fixed bottom-8 left-1/2 transform -translate-x-1/2 bg-gray-800 text-white px-6 py-3 rounded-lg shadow-lg opacity-0 transition-opacity duration-300 flex items-center">
+      <i class="fa fa-info-circle mr-2"></i>
+      <span id="toastMessage"></span>
+    </div>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="bg-mountain-green text-white py-6 mt-16">
+    <div class="container mx-auto px-4 text-center">
+      <p class="mb-2 font-serif theme-character">何以华夏·问道中原 寻光组队</p>
+      <p class="text-sm opacity-80">Why Huaxia·Inquiring Central Plains Seeking Light Team Formation</p>
+      <p class="mt-4 text-xs opacity-70">© 2023 寻光组队系统 | © 2023 Seeking Light Team Formation System</p>
+    </div>
+  </footer>
+
+  <script>
+    // 全局数据存储
+    const appData = {
+      currentUser: null,
+      isAdmin: false,
+      groups: [
+        { id: 1, name: "龙门组", nameEn: "Longmen Group" },
+        { id: 2, name: "嵩山组", nameEn: "Songshan Group" },
+        { id: 3, name: "黄河组", nameEn: "Yellow River Group" },
+        { id: 4, name: "殷墟组", nameEn: "Yin Ruins Group" },
+        { id: 5, name: "洛水组", nameEn: "Luoshui Group" }
+      ],
+      participants: [], // 存储已抽签的参与者
+      adminPassword: "admin2023", // 管理员密码
+      userPassword: "wen dao 2023" // 用户密码
+    };
+
+    // DOM元素
+    const elements = {
+      loginSection: document.getElementById('loginSection'),
+      drawingSection: document.getElementById('drawingSection'),
+      resultSection: document.getElementById('resultSection'),
+      adminSection: document.getElementById('adminSection'),
+      loginForm: document.getElementById('loginForm'),
+      nameInput: document.getElementById('name'),
+      passwordInput: document.getElementById('password'),
+      drawButton: document.getElementById('drawButton'),
+      backButton: document.getElementById('backButton'),
+      adminBackButton: document.getElementById('adminBackButton'),
+      downloadAllBtn: document.getElementById('downloadAllBtn'),
+      downloadSummaryBtn: document.getElementById('downloadSummaryBtn'),
+      logoutBtn: document.getElementById('logoutBtn'),
+      userStatus: document.getElementById('userStatus'),
+      currentUserEl: document.getElementById('currentUser'),
+      drawingUserName: document.getElementById('drawingUserName'),
+      resultUserName: document.getElementById('resultUserName'),
+      groupNumber: document.getElementById('groupNumber'),
+      groupName: document.getElementById('groupName'),
+      groupNameEn: document.getElementById('groupNameEn'),
+      toast: document.getElementById('toast'),
+      toastMessage: document.getElementById('toastMessage')
+    };
+
+    // 显示提示信息
+    function showToast(message) {
+      elements.toastMessage.textContent = message;
+      elements.toast.classList.add('opacity-100');
+      setTimeout(() => {
+        elements.toast.classList.remove('opacity-100');
+      }, 3000);
+    }
+
+    // 显示指定区域，隐藏其他区域
+    function showSection(sectionId) {
+      elements.loginSection.classList.add('hidden');
+      elements.drawingSection.classList.add('hidden');
+      elements.resultSection.classList.add('hidden');
+      elements.adminSection.classList.add('hidden');
+      
+      document.getElementById(sectionId).classList.remove('hidden');
+      
+      // 触发滚动动画
+      setTimeout(() => {
+        const sections = document.querySelectorAll('.scroll-reveal');
+        sections.forEach(section => {
+          if (!section.classList.contains('hidden')) {
+            section.classList.add('active');
+          } else {
+            section.classList.remove('active');
+          }
+        });
+      }, 100);
+    }
+
+    // 登录处理
+    function handleLogin(name, password) {
+      // 检查是否为管理员登录
+      if (password === appData.adminPassword) {
+        appData.currentUser = "管理员 | Admin";
+        appData.isAdmin = true;
+        elements.currentUserEl.textContent = appData.currentUser;
+        elements.userStatus.classList.remove('hidden');
+        showSection('adminSection');
+        initGroupChart();
+        showToast('管理员登录成功 | Admin logged in successfully');
+        return true;
+      }
+      
+      // 检查用户密码
+      if (password !== appData.userPassword) {
+        showToast('密码错误 | Incorrect password');
+        return false;
+      }
+      
+      // 检查姓名是否为空
+      if (!name.trim()) {
+        showToast('请输入姓名 | Please enter your name');
+        return false;
+      }
+      
+      // 用户登录成功
+      appData.currentUser = name.trim();
+      appData.isAdmin = false;
+      elements.currentUserEl.textContent = appData.currentUser;
+      elements.userStatus.classList.remove('hidden');
+      
+      // 检查是否已经抽过签
+      const existingUser = appData.participants.find(p => p.name === appData.currentUser);
+      if (existingUser) {
+        // 显示之前的抽签结果
+        showUserResult(existingUser.groupId);
+      } else {
+        // 显示抽签页面
+        elements.drawingUserName.textContent = `欢迎，${appData.currentUser} | Welcome, ${appData.currentUser}`;
+        showSection('drawingSection');
+      }
+      
+      showToast('登录成功 | Login successful');
+      return true;
+    }
+
+    // 抽签处理
+    function handleDraw() {
+      // 检查每个组的人数，确保不超过11人
+      const groupCounts = [0, 0, 0, 0, 0]; // 对应5个组
+      appData.participants.forEach(p => {
+        groupCounts[p.groupId - 1]++;
+      });
+      
+      // 找出还有名额的组
+      const availableGroups = [];
+      groupCounts.forEach((count, index) => {
+        if (count < 11) {
+          availableGroups.push(index + 1); // 组ID从1开始
+        }
+      });
+      
+      // 如果所有组都满了
+      if (availableGroups.length === 0) {
+        showToast('所有组别已额满 | All groups are full');
+        return;
+      }
+      
+      // 随机选择一个可用的组
+      const randomIndex = Math.floor(Math.random() * availableGroups.length);
+      const groupId = availableGroups[randomIndex];
+      
+      // 保存抽签结果
+      appData.participants.push({
+        name: appData.currentUser,
+        groupId: groupId,
+        timestamp: new Date().toISOString()
+      });
+      
+      // 显示抽签结果
+      showUserResult(groupId);
+    }
+
+    // 显示用户抽签结果
+    function showUserResult(groupId) {
+      const group = appData.groups.find(g => g.id === groupId);
+      if (group) {
+        elements.resultUserName.textContent = `${appData.currentUser} 的分组 | ${appData.currentUser}'s Group`;
+        elements.groupNumber.textContent = `${groupId}组`;
+        elements.groupName.textContent = group.name;
+        elements.groupNameEn.textContent = group.nameEn;
+        showSection('resultSection');
+        showToast('抽签完成 | Drawing completed');
+      }
+    }
+
+    // 初始化分组统计图表
+    function initGroupChart() {
+      // 计算每个组的人数
+      const groupCounts = [0, 0, 0, 0, 0];
+      appData.participants.forEach(p => {
+        groupCounts[p.groupId - 1]++;
+      });
+      
+      const ctx = document.getElementById('groupChart').getContext('2d');
+      
+      // 销毁已存在的图表
+      if (window.groupChartInstance) {
+        window.groupChartInstance.destroy();
+      }
+      
+      // 创建新图表
+      window.groupChartInstance = new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels: appData.groups.map(g => `${g.id}组 - ${g.name}`),
+          datasets: [{
+            label: '人数 | Number of People',
+            data: groupCounts,
+            backgroundColor: [
+              'rgba(42, 111, 48, 0.7)',
+              'rgba(74, 143, 80, 0.7)',
+              'rgba(230, 184, 92, 0.7)',
+              'rgba(242, 211, 136, 0.7)',
+              'rgba(42, 111, 48, 0.5)'
+            ],
+            borderColor: [
+              'rgba(42, 111, 48, 1)',
+              'rgba(74, 143, 80, 1)',
+              'rgba(230, 184, 92, 1)',
+              'rgba(242, 211, 136, 1)',
+              'rgba(42, 111, 48, 0.8)'
+            ],
+            borderWidth: 1
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            y: {
+              beginAtZero: true,
+              max: 11,
+              ticks: {
+                stepSize: 1
+              }
+            }
+          },
+          plugins: {
+            legend: {
+              position: 'top',
+            },
+            title: {
+              display: false
+            }
+          }
+        }
+      });
+    }
+
+    // 下载全部数据
+    function downloadAllData() {
+      let csvContent = "姓名,组别,组名,抽签时间\n"; // 中文标题
+      csvContent += "Name,Group ID,Group Name,Timestamp\n"; // 英文标题
+      
+      appData.participants.forEach(p => {
+        const group = appData.groups.find(g => g.id === p.groupId);
+        csvContent += `${p.name},${p.groupId},${group.name},${p.timestamp}\n`;
+      });
+      
+      downloadCSV(csvContent, "group_drawing_all_data.csv");
+    }
+
+    // 下载汇总信息
+    function downloadSummary() {
+      let csvContent = "组别,组名,人数\n"; // 中文标题
+      csvContent += "Group ID,Group Name,Number of People\n"; // 英文标题
+      
+      // 计算每个组的人数
+      const groupCounts = [0, 0, 0, 0, 0];
+      appData.participants.forEach(p => {
+        groupCounts[p.groupId - 1]++;
+      });
+      
+      appData.groups.forEach((group, index) => {
+        csvContent += `${group.id},${group.name},${groupCounts[index]}\n`;
+      });
+      
+      csvContent += "\n总人数,Total Participants," + appData.participants.length + "\n";
+      
+      downloadCSV(csvContent, "group_drawing_summary.csv");
+    }
+
+    // 下载CSV文件
+    function downloadCSV(content, filename) {
+      const blob = new Blob([content], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      
+      const link = document.createElement('a');
+      link.setAttribute('href', url);
+      link.setAttribute('download', filename);
+      link.style.visibility = 'hidden';
+      
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      
+      showToast('文件已下载 | File downloaded');
+    }
+
+    // 登出处理
+    function handleLogout() {
+      appData.currentUser = null;
+      appData.isAdmin = false;
+      elements.userStatus.classList.add('hidden');
+      elements.loginForm.reset();
+      showSection('loginSection');
+      showToast('已退出登录 | Logged out');
+    }
+
+    // 事件监听
+    function setupEventListeners() {
+      // 登录表单提交
+      elements.loginForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = elements.nameInput.value.trim();
+        const password = elements.passwordInput.value;
+        handleLogin(name, password);
+      });
+      
+      // 抽签按钮
+      elements.drawButton.addEventListener('click', handleDraw);
+      
+      // 返回按钮
+      elements.backButton.addEventListener('click', () => {
+        elements.drawingUserName.textContent = `欢迎，${appData.currentUser} | Welcome, ${appData.currentUser}`;
+        showSection('drawingSection');
+      });
+      
+      // 管理员返回按钮
+      elements.adminBackButton.addEventListener('click', handleLogout);
+      
+      // 下载按钮
+      elements.downloadAllBtn.addEventListener('click', downloadAllData);
+      elements.downloadSummaryBtn.addEventListener('click', downloadSummary);
+      
+      // 登出按钮
+      elements.logoutBtn.addEventListener('click', handleLogout);
+      
+      // 滚动动画
+      window.addEventListener('scroll', () => {
+        const sections = document.querySelectorAll('.scroll-reveal');
+        sections.forEach(section => {
+          if (!section.classList.contains('hidden')) {
+            const sectionTop = section.getBoundingClientRect().top;
+            const windowHeight = window.innerHeight;
+            if (sectionTop < windowHeight * 0.85) {
+              section.classList.add('active');
+            }
+          }
+        });
+      });
+    }
+
+    // 初始化
+    function init() {
+      setupEventListeners();
+      showSection('loginSection');
+      
+      // 触发一次滚动事件以显示初始元素
+      setTimeout(() => {
+        window.dispatchEvent(new Event('scroll'));
+      }, 100);
+    }
+
+    // 启动应用
+    document.addEventListener('DOMContentLoaded', init);
+  </script>
+</body>
+</html>
